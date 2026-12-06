@@ -89,6 +89,10 @@ file = "mods/Jade-1.20.1-Forge-11.13.2.jar"
 hash = "31949971a7a8d5a5bc95ad9d400cbedfd2d65ffbfb3cea7c0b2fa3b47431a0a5"
 
 [[files]]
+file = "mods/Kiwi-1.20.1-Forge-11.10.3.jar"
+hash = "15acbdfe88c10b385d4329fffd3f3ed1738dd6ee66dc699d8d4148802c86b6c6"
+
+[[files]]
 file = "mods/L_Enders_Cataclysm-3.31-RU-full.jar"
 hash = "37f89c5137ef10f834f6f802dc898a0425cf248f5a39c394d7f299018547524f"
 

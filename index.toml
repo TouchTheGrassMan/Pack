@@ -585,6 +585,10 @@ file = "mods/pipeorgans-0.8.2-mc1.20.1-ru.jar"
 hash = "176929d5614d14e2470d59b8f19c79301295560c04b7b0f97379983f6a85afe8"
 
 [[files]]
+file = "mods/polybots-0.1.0.jar"
+hash = "16c5cfd4af3b9fcf42969d5b2785dc31769c5fc73166ea68a33a02beef7fb553"
+
+[[files]]
 file = "mods/polychat-0.1.0.jar"
 hash = "3a1c53954ae3bbaedd42ea7054c95ee3055f4eda0e7ecafc57e2a28b4db5d580"
 

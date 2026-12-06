@@ -381,10 +381,6 @@ file = "mods/doxlean-1.4.0-tacz-controls2.jar"
 hash = "685fdd83c82429769b6b7d3383d36b47223888d9bb968bacb1059c1fbb9dd1e5"
 
 [[files]]
-file = "mods/dynamiclights-v1.9-mc1.17-1.21.9-mod.jar"
-hash = "f02d2bcb995ee5531555995d6625571bc7f3518fa3f5e45bba230d08cd89a608"
-
-[[files]]
 file = "mods/eatinganimation-1.20.1-5.1.0.jar"
 hash = "878561fcf3d90c661760e2fd38ce9a1e3f4bc92ae26a7257ab5f1671e14990b7"
 

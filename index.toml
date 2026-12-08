@@ -425,6 +425,10 @@ file = "mods/fast-ip-ping-v1.0.12-mc1.20.4-forge.jar"
 hash = "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a"
 
 [[files]]
+file = "mods/ferritecore-6.0.1-forge.jar"
+hash = "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+
+[[files]]
 file = "mods/festive-delight-2.0.0-forge-1.20.1-ru.jar"
 hash = "dacbc771976b22dbb5b784f764004a3c32337ce1fd1956f551b5a9ff2bb9bb49"
 

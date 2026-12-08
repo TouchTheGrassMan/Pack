@@ -593,6 +593,10 @@ file = "mods/polytech-quiet-server-list-1.1.0-forge-1.20.1.jar"
 hash = "b530d6281b3f766e9ec441d1459017ecd0fed0cab62483a90a9863e91b9520eb"
 
 [[files]]
+file = "mods/polytechcontrols-1.0.0.jar"
+hash = "6c6cc605135c08d9e0fdc287bf6cfe2d086530c24ea99573d92502bbaa6f3c4e"
+
+[[files]]
 file = "mods/polytechhub-1.0.0.jar"
 hash = "106bf1a87f567c39e94ecc80a816358e19113fd6c38a4188d47707996a08173c"
 

@@ -9,6 +9,10 @@ file = "config/polytechhub/keylayouts/shooter.txt"
 hash = "4f00f101106d84c8e728ef06353f959302b9cad058e9653b4e3606fa6f50b691"
 
 [[files]]
+file = "config/polytechhub/servers.dat"
+hash = "423c2df023c5c0f3f6c10dbbcb1b682a588f6a1dd4abf7c4e8a6f65dae74296d"
+
+[[files]]
 file = "mods/AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar"
 hash = "41688a2ba90e5b07beb0e1844cfd0b21a4294b1073de144ae0a7f519b336a18b"
 
@@ -610,7 +614,7 @@ hash = "b8008685ef0a0d95ce2f40b28f21c7666a0e84e088215c4b2ac0ec579361f1d3"
 
 [[files]]
 file = "mods/polytechhub-1.0.0.jar"
-hash = "106bf1a87f567c39e94ecc80a816358e19113fd6c38a4188d47707996a08173c"
+hash = "1e6cd372ee8fc8e896d2cc4129d1befdc8e25c10b7f583f61e86dadf3bac285a"
 
 [[files]]
 file = "mods/polytechnbtfix-forge-1.20.1-1.0.0.jar"
@@ -751,10 +755,6 @@ hash = "fc6432f3fb016f4e72a87cf6c6b3892b4db44808bf96fc61fe7866f181dcb388"
 [[files]]
 file = "resourcepacks/[1.6] Enhanced Boss Bars.zip"
 hash = "79a6a38030cbf94309289e0baff191d51c5b177f17614b0ded64493ba87d41b8"
-
-[[files]]
-file = "servers.dat"
-hash = "42b575b0ab4a82b0fcc212dbab845884bc668c6ba23a74a6d2fbafcf0a2091ee"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.5.1.zip"

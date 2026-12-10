@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fml.toml"
+hash = "d6912c567612f4a25bd4d03547d79b99745f1af8023c43078fe8cb84433ce3ee"
+
+[[files]]
 file = "config/polytechhub/keylayouts/classic.txt"
 hash = "ad046e5b2549595b43b8c376f83997244fd121f2297aa04ddad0b77aa9c77c85"
 
@@ -623,6 +627,10 @@ hash = "82ce678ce29a7faa92b26bc03e722e13a91d9cce4388b6aff9caa308de7f29a8"
 [[files]]
 file = "mods/polytechskins-1.0.0.jar"
 hash = "2c781ec52ae33671efe540b31639447dcb515912a9fa75902c6ec63c76e87052"
+
+[[files]]
+file = "mods/polytechwindow-1.0.0.jar"
+hash = "848e805100968b93e457cc739b175878149a0eb777339a445a976a50c8b8da6f"
 
 [[files]]
 file = "mods/powergrid-mc1.20.1-0.5.5.1.jar"

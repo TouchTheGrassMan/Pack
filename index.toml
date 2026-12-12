@@ -613,8 +613,8 @@ file = "mods/polytech-quiet-server-list-1.1.0-forge-1.20.1.jar"
 hash = "b530d6281b3f766e9ec441d1459017ecd0fed0cab62483a90a9863e91b9520eb"
 
 [[files]]
-file = "mods/polytechconnect-1.4.1.jar"
-hash = "65cb137cdabf5d68099548e70e77ad23d87bf3c314fcd923476a53e9e92dd042"
+file = "mods/polytechconnect-1.4.2.jar"
+hash = "26d5b885030b7a68495ea45cf993eaa421673dd457c460bf5ecd8bdb5c39af2f"
 
 [[files]]
 file = "mods/polytechcontrols-1.0.0.jar"
@@ -633,8 +633,8 @@ file = "mods/polytechskins-1.0.0.jar"
 hash = "2c781ec52ae33671efe540b31639447dcb515912a9fa75902c6ec63c76e87052"
 
 [[files]]
-file = "mods/polytechwindow-1.0.0.jar"
-hash = "848e805100968b93e457cc739b175878149a0eb777339a445a976a50c8b8da6f"
+file = "mods/polytechwindow-1.1.0.jar"
+hash = "0c1071f4760d51738c2ad00ca03c4239013666ba86a793b7b2f67ec11dbc0c38"
 
 [[files]]
 file = "mods/powergrid-mc1.20.1-0.5.5.1.jar"

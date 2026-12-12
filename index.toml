@@ -633,8 +633,8 @@ file = "mods/polytechskins-1.0.0.jar"
 hash = "2c781ec52ae33671efe540b31639447dcb515912a9fa75902c6ec63c76e87052"
 
 [[files]]
-file = "mods/polytechwindow-1.1.0.jar"
-hash = "0c1071f4760d51738c2ad00ca03c4239013666ba86a793b7b2f67ec11dbc0c38"
+file = "mods/polytechwindow-1.1.1.jar"
+hash = "cc55a4cb36e18739c7669998936d22d94548d6cb83e33a83569cb8defd6919c6"
 
 [[files]]
 file = "mods/powergrid-mc1.20.1-0.5.5.1.jar"

@@ -1,0 +1,42 @@
+# Copies the pack to our server on every push, for players whose GitHub downloads are slow.
+# Needs the secrets MIRROR_HOST, MIRROR_PORT, MIRROR_USER, MIRROR_SSH_KEY
+# (see tools/mirror/README.md in the launcher's repository).
+name: Copy the pack to our server
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    env:
+      MIRROR_HOST: ${{ secrets.MIRROR_HOST }}
+    steps:
+      - uses: actions/checkout@v6
+        if: ${{ env.MIRROR_HOST != '' }}
+
+      - name: Upload
+        if: ${{ env.MIRROR_HOST != '' }}
+        env:
+          MIRROR_PORT: ${{ secrets.MIRROR_PORT }}
+          MIRROR_USER: ${{ secrets.MIRROR_USER }}
+          MIRROR_SSH_KEY: ${{ secrets.MIRROR_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$MIRROR_SSH_KEY" > ~/.ssh/mirror
+          chmod 600 ~/.ssh/mirror
+          ssh-keyscan -p "${MIRROR_PORT:-22}" "$MIRROR_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          # --delay-updates: files are swapped in at the end, so a launch in between
+          # never sees half a pack
+          rsync -rt --delete --delay-updates --exclude '.git/' --exclude '.github/' \
+            -e "ssh -p ${MIRROR_PORT:-22} -i ~/.ssh/mirror" \
+            ./ "$MIRROR_USER@$MIRROR_HOST:pack/"
